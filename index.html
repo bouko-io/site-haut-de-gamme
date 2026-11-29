@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- SEO : remplacez par le nom et la description de votre établissement (voir contenu.md) -->
+  <title>Maison Lune — Maison d'hôtes dans la médina d'Essaouira</title>
+  <meta name="description" content="Six chambres dans un riad de la médina d'Essaouira, à trois minutes du port. Terrasse face à l'Atlantique, hammam privé, table d'hôtes le soir.">
+  <meta name="theme-color" content="#F3EEE6">
+  <link rel="canonical" href="https://maison-lune.example/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Maison Lune — Essaouira">
+  <meta property="og:description" content="Six chambres au-dessus de l'Atlantique, dans la médina d'Essaouira.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=1200&h=630&fit=crop&q=80">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header" id="haut">
+    <div class="wrap header-inner">
+      <a class="logo" href="#haut" aria-label="Maison Lune, retour en haut">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M21 4a12 12 0 1 0 7 21A13 13 0 0 1 21 4Z" fill="currentColor"/></svg>
+        <span>Maison Lune</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#maison">La maison</a>
+        <a href="#chambres">Chambres</a>
+        <a href="#journee">Une journée</a>
+        <a href="#table">Table &amp; hammam</a>
+        <a href="#reserver" class="btn btn-small">Réserver</a>
+      </nav>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu-mobile">
+        <span class="sr">Ouvrir le menu</span>
+        <i></i><i></i>
+      </button>
+    </div>
+  </header>
+
+  <div class="menu-mobile" id="menu-mobile" hidden>
+    <nav aria-label="Navigation mobile">
+      <a href="#maison">La maison</a>
+      <a href="#chambres">Chambres</a>
+      <a href="#journee">Une journée</a>
+      <a href="#table">Table &amp; hammam</a>
+      <a href="#reserver">Réserver</a>
+    </nav>
+    <p class="menu-mobile-foot">+212 5 24 00 00 00<br>reservation@maison-lune.example</p>
+  </div>
+
+  <main id="contenu">
+
+    <!-- 1. HÉROS plein écran (DESIGN.md, section 1) -->
+    <section class="hero" aria-label="Accueil">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=2400&q=80&auto=format&fit=crop"
+           srcset="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=900&q=75&auto=format&fit=crop 900w,
+                   https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=1600&q=78&auto=format&fit=crop 1600w,
+                   https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=2400&q=80&auto=format&fit=crop 2400w"
+           sizes="100vw" alt="L'Atlantique au coucher du soleil, vu depuis la plage d'Essaouira" fetchpriority="high">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-content">
+        <h1 class="hero-title">
+          <span class="line"><span>Six chambres blanches</span></span>
+          <span class="line"><span>au-dessus de <em>l'Atlantique</em>.</span></span>
+        </h1>
+        <div class="hero-foot">
+          <p class="hero-lede">Un riad du XIXᵉ siècle dans la médina d'Essaouira, à trois minutes du port. Petit-déjeuner sur la terrasse, hammam privé, table d'hôtes le soir.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="#reserver">Réserver une chambre</a>
+            <a class="link-light" href="#chambres">Voir les chambres</a>
+          </div>
+        </div>
+      </div>
+      <p class="hero-coords" aria-hidden="true">31°30′ N — 9°46′ O</p>
+    </section>
+
+    <!-- 2. INTRODUCTION éditoriale asymétrique -->
+    <section class="intro wrap" id="maison">
+      <div class="intro-text" data-reveal>
+        <p class="intro-big">Maison Lune tient dans une ancienne maison de négociant, rue fictive des Alizés. Des murs chaulés, des portes peintes en bleu de Mogador, et un toit d'où l'on voit les remparts, le port et les îles.</p>
+        <p class="intro-small">Nous recevons douze personnes au plus. Pas de télévision dans les chambres, du thé à toute heure, et Fatima, qui connaît chaque marchand de la médina.</p>
+      </div>
+      <figure class="intro-figure" data-reveal>
+        <img loading="lazy" src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?w=900&q=75&auto=format&fit=crop"
+             alt="Fontaine en zellige et plâtre sculpté dans un patio marocain" width="900" height="1200">
+        <figcaption>Le patio, carreaux de zellige d'origine.</figcaption>
+      </figure>
+      <dl class="facts" data-reveal>
+        <div><dt>6</dt><dd>chambres et suites</dd></div>
+        <div><dt>3 min</dt><dd>à pied jusqu'au port</dd></div>
+        <div><dt>1</dt><dd>hammam réservé aux hôtes</dd></div>
+        <div><dt>2 h 45</dt><dd>de route depuis Marrakech</dd></div>
+      </dl>
+    </section>
+
+    <!-- 3. CHAMBRES : une grande, deux décalées (pas trois cartes identiques) -->
+    <section class="rooms" id="chambres">
+      <div class="wrap rooms-head" data-reveal>
+        <h2 class="h2">Les chambres</h2>
+        <p>Chaque chambre a sa propre salle d'eau en tadelakt, du linge de coton lavé à l'eau de mer et une fenêtre sur le patio ou sur l'océan.</p>
+      </div>
+
+      <article class="room-feature wrap">
+        <figure class="room-feature-img" data-reveal>
+          <img loading="lazy" data-parallax src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1800&q=78&auto=format&fit=crop"
+               alt="Chambre aux boiseries chaudes, lit blanc et grandes fenêtres lumineuses" width="1800" height="1200">
+        </figure>
+        <div class="room-feature-text" data-reveal>
+          <h3 class="h3">Suite Mogador</h3>
+          <p>La plus grande, au dernier étage. Une fenêtre sur les remparts, l'autre sur la mer. On s'endort au bruit des vagues.</p>
+          <dl class="specs">
+            <div><dt>Surface</dt><dd>38 m²</dd></div>
+            <div><dt>Lit</dt><dd>180 × 200</dd></div>
+            <div><dt>Vue</dt><dd>Océan et remparts</dd></div>
+          </dl>
+          <p class="price"><span>1&nbsp;900&nbsp;MAD</span> la nuit, petit-déjeuner compris</p>
+          <a class="btn" href="#reserver" data-room="Suite Mogador">Réserver la suite</a>
+        </div>
+      </article>
+
+      <div class="room-pair wrap">
+        <article class="room-card room-card--tall" data-reveal>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1100&q=75&auto=format&fit=crop"
+               alt="Chambre aux boiseries sombres, lit bas et porte ouverte sur le jardin" width="1100" height="1375">
+          <div class="room-card-text">
+            <h3 class="h3">Chambre Alizé</h3>
+            <p>Boiseries de thuya, lit bas, une porte-fenêtre sur le jardin de figuiers.</p>
+            <p class="price"><span>1&nbsp;200&nbsp;MAD</span> la nuit</p>
+          </div>
+        </article>
+        <article class="room-card room-card--low" data-reveal>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=1000&q=75&auto=format&fit=crop"
+               alt="Chambre au salon intime, canapé capitonné et lumière douce" width="1000" height="1000">
+          <div class="room-card-text">
+            <h3 class="h3">Chambre Patio</h3>
+            <p>Au rez-de-chaussée, fraîche l'été, ouverte sur la fontaine.</p>
+            <p class="price"><span>950&nbsp;MAD</span> la nuit</p>
+          </div>
+        </article>
+      </div>
+      <p class="wrap rooms-more" data-reveal>Trois autres chambres, de 950&nbsp;à 1&nbsp;400&nbsp;MAD. <a href="#reserver">Demandez les disponibilités</a>.</p>
+    </section>
+
+    <!-- 4. UNE JOURNÉE : image collante + déroulé horaire -->
+    <section class="day" id="journee">
+      <div class="wrap day-grid">
+        <figure class="day-img">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=1200&q=75&auto=format&fit=crop"
+               alt="Vague turquoise qui se brise sur le sable, vue du ciel" width="1200" height="1500">
+        </figure>
+        <div class="day-text">
+          <h2 class="h2" data-reveal>Une journée à la maison</h2>
+          <ol class="timeline">
+            <li data-reveal><time>8 h 30</time><div><h3>Petit-déjeuner sur le toit</h3><p>Msemen chaud, miel d'arganier, jus d'orange pressé. Servi jusqu'à 11 h, personne ne vous presse.</p></div></li>
+            <li data-reveal><time>11 h</time><div><h3>Le port et la médina</h3><p>Les barques bleues rentrent avec la sardine. Fatima vous donne sa liste de marchands, à pied.</p></div></li>
+            <li data-reveal><time>16 h</time><div><h3>Hammam et thé</h3><p>Une heure de hammam privé, savon noir et gommage, puis le thé à la menthe dans le patio.</p></div></li>
+            <li data-reveal><time>20 h</time><div><h3>Table d'hôtes</h3><p>Le poisson du jour, acheté le matin au port. Un menu, une grande table, huit places.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. BANDEAU plein écran avec citation -->
+    <section class="band" aria-label="Avis d'une hôte">
+      <img loading="lazy" data-parallax src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=2200&q=75&auto=format&fit=crop"
+           alt="Vague qui se brise, lumière rose du soir" width="2200" height="1400">
+      <!-- Avis d'exemple : remplacez-le par un vrai avis client, avec son accord (voir contenu.md) -->
+      <blockquote class="band-quote" data-reveal>
+        <p>« On était venus pour deux nuits. On est repartis au bout de cinq. »</p>
+        <footer>Une hôte, en avril — avis d'exemple</footer>
+      </blockquote>
+    </section>
+
+    <!-- 6. TABLE & HAMMAM : mosaïque à deux tailles -->
+    <section class="table wrap" id="table">
+      <div class="table-text" data-reveal>
+        <h2 class="h2">La table et le hammam</h2>
+        <p>Le soir, Fatima cuisine ce que le port a donné : tajine de poisson, salade de poulpe, oranges à la cannelle. 320&nbsp;MAD par personne, sur réservation avant midi.</p>
+        <p>Le hammam se réserve à l'heure, pour une ou deux personnes. 450&nbsp;MAD avec gommage et massage à l'huile d'argan.</p>
+        <a class="btn btn-ghost" href="#reserver">Réserver une table ou un soin</a>
+      </div>
+      <figure class="table-img-a" data-reveal>
+        <img loading="lazy" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=75&auto=format&fit=crop"
+             alt="Table dressée le soir, bougies et assiettes de poisson" width="1200" height="900">
+      </figure>
+      <figure class="table-img-b" data-reveal>
+        <img loading="lazy" src="https://images.unsplash.com/photo-1489749798305-4fea3ae63d43?w=900&q=75&auto=format&fit=crop"
+             alt="Kasbah en terre et palmeraie au pied de l'Atlas" width="900" height="900">
+        <figcaption>Excursion d'une journée vers l'arrière-pays, sur demande.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 7. RÉSERVER : coordonnées + formulaire (ouvre un e-mail prêt à envoyer) -->
+    <section class="book" id="reserver">
+      <div class="wrap book-grid">
+        <div class="book-info" data-reveal>
+          <h2 class="h2">Réserver</h2>
+          <p>Écrivez-nous vos dates : nous répondons dans la journée, en français, en anglais ou en darija.</p>
+          <ul class="contact">
+            <li><a href="tel:+212524000000">+212 5 24 00 00 00</a></li>
+            <li><a href="https://wa.me/212600000000">WhatsApp</a></li>
+            <li><a href="mailto:reservation@maison-lune.example">reservation@maison-lune.example</a></li>
+          </ul>
+          <p class="address">Rue fictive des Alizés, médina, Essaouira.<br>Aéroport Essaouira-Mogador à 20 minutes. Transfert sur demande.</p>
+        </div>
+        <form class="book-form" id="form-resa" data-reveal novalidate>
+          <div class="field-row">
+            <label>Arrivée<input type="date" name="arrivee" required></label>
+            <label>Départ<input type="date" name="depart" required></label>
+          </div>
+          <div class="field-row">
+            <label>Voyageurs
+              <select name="voyageurs"><option>1</option><option selected>2</option><option>3</option><option>4</option></select>
+            </label>
+            <label>Chambre
+              <select name="chambre"><option>Peu importe</option><option>Suite Mogador</option><option>Chambre Alizé</option><option>Chambre Patio</option></select>
+            </label>
+          </div>
+          <label>Votre nom<input type="text" name="nom" autocomplete="name" required></label>
+          <label>Un mot pour nous (facultatif)<textarea name="message" rows="3"></textarea></label>
+          <button class="btn btn-light" type="submit">Envoyer la demande</button>
+          <p class="form-note" role="status" aria-live="polite">Le bouton ouvre votre messagerie avec la demande déjà rédigée.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-mark" aria-hidden="true">Maison Lune</p>
+      <div class="footer-row">
+        <p>© <span id="annee">2026</span> Maison Lune, Essaouira. Établissement fictif, site d'exemple.</p>
+        <p>Photos : Unsplash (provisoires).</p>
+        <a href="#haut">Haut de page</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP 3.15.1 depuis cdnjs (URL vérifiées le 29/11/2026 : HTTP 200). Le site reste lisible si elles ne chargent pas. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/ScrollTrigger.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
